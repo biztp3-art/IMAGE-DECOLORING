@@ -1,0 +1,19 @@
+# Large model weights — download manually (see README)
+*.caffemodel
+*.h5
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
